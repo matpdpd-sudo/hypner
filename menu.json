@@ -1,0 +1,358 @@
+{
+  "kcal_palestra": 2000,
+  "kcal_riposo": 2000,
+  "proteine_g": 170,
+  "finestra": {
+    "inizio": "15:00",
+    "fine": "23:00"
+  },
+  "orari": {
+    "pranzo": "15:00",
+    "merenda": "18:00",
+    "allenamento": "19:30-20:30",
+    "cena": "21:00-21:30"
+  },
+  "giorni_palestra": [
+    "lunedì",
+    "mercoledì",
+    "venerdì"
+  ],
+  "regola_riposo": "Stesse quantità tutti i giorni.",
+  "varianti": {
+    "pranzo": [
+      {
+        "id": "p1",
+        "piatto": "Piadina bianca con prosciutto cotto magro, Galbanone e skyr",
+        "ingredienti": "Piadina bianca 1 pz; Prosciutto cotto magro 8 fette; Galbanone 2 fette; Skyr o yogurt greco 0% 1 vasetto",
+        "minuti": 5,
+        "kcal": 700,
+        "proteine_g": 59,
+        "veloce": true
+      },
+      {
+        "id": "p2",
+        "piatto": "Piadina bianca con fesa di manzo, Galbanone e skyr",
+        "ingredienti": "Piadina bianca 1 pz; Fesa di manzo affettata 8 fette; Galbanone 2 fette; Skyr o yogurt greco 0% 1 vasetto",
+        "minuti": 5,
+        "kcal": 700,
+        "proteine_g": 62,
+        "veloce": true
+      },
+      {
+        "id": "p3",
+        "piatto": "Piadina bianca con fesa di tacchino, mozzarella light, pomodorini e mela",
+        "ingredienti": "Piadina bianca 1 pz; Fesa di tacchino affettata 8 fette; Mozzarella light 1 pz; Pomodorini 1 ciotola; Mela 1 pz",
+        "minuti": 5,
+        "kcal": 745,
+        "proteine_g": 62,
+        "veloce": false
+      },
+      {
+        "id": "p4",
+        "piatto": "Piadina bianca con bresaola, fiocchi di latte, rucola e mela",
+        "ingredienti": "Piadina bianca 1 pz; Bresaola 8 fette; Fiocchi di latte 1 vasetto; Rucola in busta 1 ciotola; Mela 1 pz",
+        "minuti": 5,
+        "kcal": 700,
+        "proteine_g": 60,
+        "veloce": false
+      },
+      {
+        "id": "p5",
+        "piatto": "Pasta al pomodoro con tonno, Parmigiano e insalata in busta",
+        "ingredienti": "Pasta (normale o integrale) 1 piatto; Tonno al naturale 2 scatolette; Passata di pomodoro 1 bicchiere; Parmigiano 3 cucchiai; Olio EVO 1 cucchiaio; Insalata in busta 1 ciotola",
+        "minuti": 12,
+        "kcal": 730,
+        "proteine_g": 52,
+        "veloce": false
+      },
+      {
+        "id": "p6",
+        "piatto": "Pasta con sgombro al naturale, pomodorini e Parmigiano",
+        "ingredienti": "Pasta (normale o integrale) 1 piatto; Sgombro al naturale 2 scatolette; Pomodorini 1 ciotola; Parmigiano 2 cucchiai; Olio EVO 1 cucchiaio",
+        "minuti": 12,
+        "kcal": 745,
+        "proteine_g": 51,
+        "veloce": false
+      },
+      {
+        "id": "p7",
+        "piatto": "Riso pronto con uova sode, maionese, tonno e pomodorini",
+        "ingredienti": "Riso basmati già cotto 1 piatto; Uova sode 3 pz; Maionese 1 cucchiaio; Tonno al naturale 2 scatolette; Pomodorini 1 ciotola",
+        "minuti": 5,
+        "kcal": 760,
+        "proteine_g": 53,
+        "veloce": false
+      },
+      {
+        "id": "p8",
+        "piatto": "Insalatona con uova sode, maionese, tacchino, fagioli e pane integrale",
+        "ingredienti": "Uova sode 3 pz; Maionese 1 cucchiaio; Fesa di tacchino affettata 6 fette; Fagioli cannellini 1 scatoletta; Insalata in busta 1 ciotola; Pane integrale 1 fetta",
+        "minuti": 10,
+        "kcal": 755,
+        "proteine_g": 62,
+        "veloce": false
+      },
+      {
+        "id": "p9",
+        "piatto": "Insalata di patate al vapore con uova sode, maionese, tonno e pomodorini",
+        "ingredienti": "Patate al vapore 1 piatto; Uova sode 3 pz; Maionese 1 cucchiaio; Tonno al naturale 2 scatolette; Pomodorini 1 ciotola; Insalata in busta 1 ciotola",
+        "minuti": 10,
+        "kcal": 690,
+        "proteine_g": 54,
+        "veloce": false
+      },
+      {
+        "id": "p10",
+        "piatto": "Insalata di farro pronto con tonno, lenticchie, pomodorini e rucola",
+        "ingredienti": "Farro già cotto 1 piatto; Tonno al naturale 2 scatolette; Lenticchie in barattolo 1 scatoletta; Pomodorini 1 ciotola; Rucola in busta 1 ciotola; Olio EVO 1 cucchiaio",
+        "minuti": 5,
+        "kcal": 755,
+        "proteine_g": 56,
+        "veloce": true
+      },
+      {
+        "id": "p11",
+        "piatto": "Riso pronto con gamberi surgelati e piselli in padella",
+        "ingredienti": "Riso basmati già cotto 1 piatto; Gamberi surgelati 1 ciotola; Piselli surgelati 1 ciotola; Olio EVO 1 cucchiaio",
+        "minuti": 10,
+        "kcal": 710,
+        "proteine_g": 55,
+        "veloce": false
+      },
+      {
+        "id": "p12",
+        "piatto": "Petto di pollo in padella con riso pronto e insalata in busta",
+        "ingredienti": "Petto di pollo 2 fette; Riso basmati già cotto 1 piatto; Insalata in busta 1 ciotola; Olio EVO 1 cucchiaio",
+        "minuti": 12,
+        "kcal": 685,
+        "proteine_g": 61,
+        "veloce": false
+      }
+    ],
+    "merenda": [
+      {
+        "id": "m1",
+        "piatto": "Ciotola di skyr con avena, banana e mandorle",
+        "ingredienti": "Skyr naturale 1 ciotola; Fiocchi di avena 4 cucchiai; Banana 1 pz; Mandorle 1 pugno",
+        "minuti": 5,
+        "kcal": 490,
+        "proteine_g": 35,
+        "veloce": false
+      },
+      {
+        "id": "m2",
+        "piatto": "Pane integrale con bresaola, Parmigiano e mela",
+        "ingredienti": "Pane integrale 2 fette; Bresaola 7 fette; Parmigiano 1 cucchiaio; Mela 1 pz",
+        "minuti": 5,
+        "kcal": 475,
+        "proteine_g": 39,
+        "veloce": true
+      },
+      {
+        "id": "m3",
+        "piatto": "Piadina bianca con prosciutto crudo magro e skyr",
+        "ingredienti": "Piadina bianca 1 pz; Prosciutto crudo magro 4 fette; Skyr o yogurt greco 0% 1 vasetto",
+        "minuti": 5,
+        "kcal": 485,
+        "proteine_g": 40,
+        "veloce": false
+      },
+      {
+        "id": "m4",
+        "piatto": "Yogurt greco con avena, frutti di bosco e noci",
+        "ingredienti": "Yogurt greco 0% 1 ciotola; Fiocchi di avena 3 cucchiai; Frutti di bosco 1 ciotola; Noci 1 pugno",
+        "minuti": 5,
+        "kcal": 415,
+        "proteine_g": 33,
+        "veloce": true
+      },
+      {
+        "id": "m5",
+        "piatto": "Pane integrale con tacchino affettato, fiocchi di latte e mela",
+        "ingredienti": "Pane integrale 1 fetta; Fesa di tacchino affettata 5 fette; Fiocchi di latte 1 vasetto; Mela 1 pz",
+        "minuti": 5,
+        "kcal": 440,
+        "proteine_g": 43,
+        "veloce": false
+      },
+      {
+        "id": "m6",
+        "piatto": "Pane integrale con salmone affumicato e kiwi",
+        "ingredienti": "Pane integrale 2 fette; Salmone affumicato 1 confezione; Kiwi 2 pz",
+        "minuti": 5,
+        "kcal": 490,
+        "proteine_g": 32,
+        "veloce": false
+      },
+      {
+        "id": "m7",
+        "piatto": "Skyr al miele con gallette di riso e mandorle",
+        "ingredienti": "Skyr naturale 1 ciotola; Gallette di riso 4 pz; Miele 1 cucchiaio; Mandorle 1 pugno",
+        "minuti": 5,
+        "kcal": 415,
+        "proteine_g": 31,
+        "veloce": true
+      },
+      {
+        "id": "m8",
+        "piatto": "Toast con prosciutto cotto magro, ricotta magra e arancia",
+        "ingredienti": "Pane integrale 2 fette; Prosciutto cotto magro 6 fette; Ricotta magra 2 cucchiai; Arancia 1 pz",
+        "minuti": 5,
+        "kcal": 480,
+        "proteine_g": 36,
+        "veloce": false
+      }
+    ],
+    "cena": [
+      {
+        "id": "c1",
+        "piatto": "Petto di pollo in padella con patate al vapore, insalata e yogurt greco al miele",
+        "ingredienti": "Petto di pollo 2 fette; Patate al vapore 1 piatto; Insalata in busta 1 ciotola; Olio EVO 1 cucchiaio; Yogurt greco 0% 1 ciotola; Miele 1 cucchiaio",
+        "minuti": 12,
+        "kcal": 800,
+        "proteine_g": 80,
+        "veloce": false
+      },
+      {
+        "id": "c2",
+        "piatto": "Filetti di merluzzo in padella con pomodorini, patate al vapore, insalata e yogurt greco al miele",
+        "ingredienti": "Filetti di merluzzo 2 pz; Patate al vapore 1 piatto; Pomodorini 1 ciotola; Insalata in busta 1 ciotola; Olio EVO 1 cucchiaio; Yogurt greco 0% 1 ciotola; Miele 1 cucchiaio",
+        "minuti": 12,
+        "kcal": 760,
+        "proteine_g": 80,
+        "veloce": false
+      },
+      {
+        "id": "c3",
+        "piatto": "Manzo magro in padella con rucola, pane integrale e skyr al miele e frutti di bosco",
+        "ingredienti": "Manzo magro 2 fette; Rucola in busta 1 ciotola; Pane integrale 2 fette; Olio EVO 1 cucchiaio; Skyr naturale 1 vasetto; Miele 1 cucchiaio; Frutti di bosco 1 ciotola",
+        "minuti": 10,
+        "kcal": 825,
+        "proteine_g": 76,
+        "veloce": false
+      },
+      {
+        "id": "c4",
+        "piatto": "Salmone in padella o friggitrice ad aria con patate al vapore, insalata, fiocchi di latte e mela",
+        "ingredienti": "Filetto di salmone 1 pz; Patate al vapore 1 piatto; Insalata in busta 1 ciotola; Fiocchi di latte 1 vasetto; Mela 1 pz",
+        "minuti": 12,
+        "kcal": 815,
+        "proteine_g": 69,
+        "veloce": false
+      },
+      {
+        "id": "c5",
+        "piatto": "Filetti di orata in padella con patate al vapore, insalata e skyr al miele con fragole",
+        "ingredienti": "Filetti di orata 2 pz; Patate al vapore 1 piatto; Insalata in busta 1 ciotola; Olio EVO 1 cucchiaio; Skyr naturale 1 vasetto; Miele 1 cucchiaio; Fragole 1 ciotola",
+        "minuti": 12,
+        "kcal": 810,
+        "proteine_g": 72,
+        "veloce": false
+      },
+      {
+        "id": "c6",
+        "piatto": "Lonza di maiale magra in padella con insalata, pane integrale e yogurt greco con banana",
+        "ingredienti": "Lonza di maiale magra 2 fette; Insalata in busta 1 ciotola; Pane integrale 2 fette; Olio EVO 1 cucchiaio; Yogurt greco 0% 1 vasetto; Banana 1 pz",
+        "minuti": 12,
+        "kcal": 820,
+        "proteine_g": 75,
+        "veloce": false
+      },
+      {
+        "id": "c7",
+        "piatto": "Piatto freddo con uova sode, maionese, tonno, pane integrale e yogurt greco con mela",
+        "ingredienti": "Uova sode 3 pz; Maionese 1 cucchiaio; Tonno al naturale 2 scatolette; Insalata in busta 1 ciotola; Pane integrale 1 fetta; Yogurt greco 0% 1 ciotola; Mela 1 pz",
+        "minuti": 5,
+        "kcal": 810,
+        "proteine_g": 78,
+        "veloce": true
+      },
+      {
+        "id": "c8",
+        "piatto": "Insalata fredda di ceci, tacchino affettato, fiocchi di latte, pane integrale e pera",
+        "ingredienti": "Ceci in barattolo 1 scatoletta; Fesa di tacchino affettata 8 fette; Fiocchi di latte 1 vasetto; Pomodorini 1 ciotola; Pane integrale 1 fetta; Pera 1 pz",
+        "minuti": 5,
+        "kcal": 760,
+        "proteine_g": 70,
+        "veloce": true
+      },
+      {
+        "id": "c9",
+        "piatto": "Petto di tacchino in padella con riso pronto, insalata e skyr con fragole",
+        "ingredienti": "Petto di tacchino 2 fette; Riso basmati già cotto 1 piatto; Insalata in busta 1 ciotola; Olio EVO 1 cucchiaio; Skyr naturale 1 vasetto; Fragole 1 ciotola",
+        "minuti": 10,
+        "kcal": 840,
+        "proteine_g": 77,
+        "veloce": false
+      },
+      {
+        "id": "c10",
+        "piatto": "Hamburger di manzo magro in padella con patate al vapore, insalata e yogurt greco con fragole",
+        "ingredienti": "Hamburger di manzo magro 2 pz; Patate al vapore 1 piatto; Insalata in busta 1 ciotola; Olio EVO 1 cucchiaio; Yogurt greco 0% 1 ciotola; Fragole 1 ciotola",
+        "minuti": 10,
+        "kcal": 830,
+        "proteine_g": 76,
+        "veloce": false
+      },
+      {
+        "id": "c11",
+        "piatto": "Sgombro al naturale con fagioli cannellini, insalata, pane integrale e skyr ai frutti di bosco",
+        "ingredienti": "Sgombro al naturale 2 scatolette; Fagioli cannellini 1 scatoletta; Insalata in busta 1 ciotola; Pane integrale 1 fetta; Olio EVO 1 cucchiaio; Skyr naturale 1 vasetto; Frutti di bosco 1 ciotola",
+        "minuti": 5,
+        "kcal": 810,
+        "proteine_g": 72,
+        "veloce": true
+      },
+      {
+        "id": "c12",
+        "piatto": "Petto di pollo alla pizzaiola in padella con Parmigiano, insalata, pane integrale e mela",
+        "ingredienti": "Petto di pollo 2 fette; Passata di pomodoro 1 bicchiere; Parmigiano 2 cucchiai; Insalata in busta 1 ciotola; Pane integrale 2 fette; Olio EVO 1 cucchiaio; Mela 1 pz",
+        "minuti": 12,
+        "kcal": 820,
+        "proteine_g": 75,
+        "veloce": false
+      }
+    ]
+  },
+  "settimana_esempio": {
+    "lunedi": {
+      "pranzo": "p1",
+      "merenda": "m1",
+      "cena": "c1"
+    },
+    "martedi": {
+      "pranzo": "p5",
+      "merenda": "m2",
+      "cena": "c2"
+    },
+    "mercoledi": {
+      "pranzo": "p2",
+      "merenda": "m5",
+      "cena": "c3"
+    },
+    "giovedi": {
+      "pranzo": "p3",
+      "merenda": "m4",
+      "cena": "c4"
+    },
+    "venerdi": {
+      "pranzo": "p6",
+      "merenda": "m8",
+      "cena": "c9"
+    },
+    "sabato": {
+      "pranzo": "p8",
+      "merenda": "m7",
+      "cena": "c6"
+    }
+  },
+  "abitudini": [
+    "Finestra 16:8 rispettata (primo pasto dalle 15:00, cena finita entro le 23:00)",
+    "Proteine alte in tutti i pasti della giornata",
+    "Almeno 2,5 litri di acqua (mattina solo acqua, caffè o tè senza zucchero)",
+    "Almeno 7.500 passi fatti oggi",
+    "Pause dalla sedia (2-3 minuti in piedi ogni ora di PC, o 15 minuti di camminata prima di pranzo)",
+    "Almeno 7 ore di sonno",
+    "Zero calorie liquide dal lunedì al sabato (niente alcol, bibite o succhi)"
+  ]
+}
